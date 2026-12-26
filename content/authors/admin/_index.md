@@ -6,7 +6,12 @@ last_name: Alfageeh
 superuser: true
 highlight_name: true
 
-role: PhD Student and Lecturer | Generative AI in Computing Education
+role: PhD Student and Lecturer | Reliable and Interpretable AI Systems
+
+summary: >-
+  Ali Alfageeh is a PhD student and lecturer researching reliable, interpretable,
+  and observable LLM-based systems, multi-agent AI, semantic reasoning, and
+  software engineering for AI.
 
 organizations:
   - name: University of Houston
@@ -25,27 +30,30 @@ profiles:
     url: https://www.aminalipour.com/team
 
 interests:
-  - Generative AI in computing education
-  - Student-AI interaction
-  - Multilingual prompting
-  - Trust in AI
-  - Efficient prompting and few-shot selection
+  - LLM-based Multi-Agent Systems
+  - AI Reliability and Observability
+  - Neuro-Symbolic AI and Semantic Reasoning
+  - Interpretable Natural Language Processing
+  - Software Engineering for AI Systems
+  - Agent Coordination and Fault Detection
+  - Human–AI Interaction
+  - Generative AI in Computing Education
 
 education:
-  - area: Computer Science
+  - area: Ph.D. in Computer Science (In Progress)
     institution: University of Houston
     date_start: 2023-08-01
     date_end: ''
-    summary: PhD student in the Amin Alipour Lab since Fall 2023.
-  - area: Computer Software Engineering (Master's degree)
+    summary: Ph.D. student advised by Dr. Amin Alipour since Fall 2023.
+  - area: M.S. in Software Engineering
     institution: Florida Institute of Technology
     date_start: 2017-01-01
     date_end: 2019-01-01
-  - area: English for Academic Purposes and Pre-Master Program
+  - area: English for Academic Purposes and Pre-Master's Program
     institution: San Diego State University, American Language Institute
     date_start: 2015-01-01
     date_end: 2016-01-01
-  - area: Computer Science (Bachelor's degree)
+  - area: B.S. in Computer Science
     institution: Umm Al-Qura University
     date_start: 2009-01-01
     date_end: 2014-01-01
@@ -81,14 +89,20 @@ work:
 skills:
   - name: Research Areas
     items:
-      - name: Generative AI in Computing Education
+      - name: LLM-based Multi-Agent Systems
         icon: code-bracket
-      - name: Student-AI Interaction
+      - name: Reliability and Observability
         icon: command-line
-      - name: Prompting and LLM Efficiency
+      - name: Semantic Reasoning and Interpretability
         icon: circle-stack
 ---
 
 ## About Me
 
-I am a PhD student at the University of Houston and a lecturer at Umm Al-Qura University. My research examines how students interact with generative AI, including multilingual prompting, trust in AI, and efficient use of large language models.
+I am a PhD student in Computer Science at the University of Houston, advised by Dr. Amin Alipour, and a lecturer at Umm Al-Qura University.
+
+My research focuses on improving the reliability, interpretability, and observability of large language model (LLM)-based systems, with particular emphasis on multi-agent systems, semantic reasoning, and software engineering for AI.
+
+I investigate how natural language instructions can be represented as structured propositions to enable interpretable semantic analysis, requirement tracking, and fault detection. My current work explores proposition-based representations, semantic information preservation across agent interactions, and techniques for identifying failures in LLM-based multi-agent workflows.
+
+I am also interested in adapting established principles from software engineering, distributed systems, and computer architecture to address emerging reliability and coordination challenges in agentic AI systems. My broader research interests include human–AI interaction and the application of generative AI in computing education.

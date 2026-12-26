@@ -2,9 +2,13 @@
 title: ""
 date: 2022-10-24
 type: landing
+summary: >-
+  Ali Alfageeh is a PhD student and lecturer researching reliable and
+  interpretable AI systems, semantic reasoning, and dependable LLM-based
+  multi-agent workflows.
 
 design:
-  spacing: "6rem"
+  spacing: "3rem"
 
 sections:
   - block: resume-biography-3
